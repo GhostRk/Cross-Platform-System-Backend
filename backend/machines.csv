@@ -1,0 +1,2 @@
+machine_id,hostname,os,last_ip,first_seen,last_seen,latest_status,latest_check_time,cpu_percent,mem_percent,disk_percent,temp_c,issues
+PC-01,test-machine,Linux,127.0.0.1,2025-08-19T18:55:45.184019,2025-08-21T17:32:31.580977,healthy,2025-08-21T17:32:31.595114,25.5,55.0,72.1,,
